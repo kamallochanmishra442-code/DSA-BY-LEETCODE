@@ -32,4 +32,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/kamallochanmishra442-code/DSA-BY-LEETCODE/tree/master/1910-remove-all-occurrences-of-a-substring) |
+## Array
+|  |
+| ------- |
+| [0240-search-a-2d-matrix-ii](https://github.com/kamallochanmishra442-code/DSA-BY-LEETCODE/tree/master/0240-search-a-2d-matrix-ii) |
+## Binary Search
+|  |
+| ------- |
+| [0240-search-a-2d-matrix-ii](https://github.com/kamallochanmishra442-code/DSA-BY-LEETCODE/tree/master/0240-search-a-2d-matrix-ii) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0240-search-a-2d-matrix-ii](https://github.com/kamallochanmishra442-code/DSA-BY-LEETCODE/tree/master/0240-search-a-2d-matrix-ii) |
+## Matrix
+|  |
+| ------- |
+| [0240-search-a-2d-matrix-ii](https://github.com/kamallochanmishra442-code/DSA-BY-LEETCODE/tree/master/0240-search-a-2d-matrix-ii) |
 <!---LeetCode Topics End-->
